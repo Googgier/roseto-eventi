@@ -4067,5 +4067,24 @@
     "price": "gratis",
     "image": "images/oltre-il-silenzio-2026.jpg",
     "updatedAt": "2026-11-20"
+  },
+  {
+    "id": "roseto-damare-classica-jazz-5-dicembre-2026",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "displayDate": "5 Dic 2026",
+    "time": "21:00",
+    "title": "Roseto d’aMare – Classica & Jazz 2026: Giovani talenti abruzzesi",
+    "venue": "Museo di Montepagano, Borgo di Montepagano, Roseto",
+    "city": "Roseto",
+    "description": "Concerto della rassegna Roseto d’aMare – Classica & Jazz 2026 dedicato ai giovani talenti abruzzesi. Ingresso libero.",
+    "tags": [
+      "Musica",
+      "Classica"
+    ],
+    "sourceUrl": "https://www.visitroseto.it/events/roseto-damare-classica-jazz-2026-9/",
+    "price": "gratis",
+    "image": "images/img-roseto-damare-classica-jazz-5-dicembre-2026.jpg",
+    "updatedAt": "2026-11-24"
   }
 ]
