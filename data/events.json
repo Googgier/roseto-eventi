@@ -4086,5 +4086,43 @@
     "price": "gratis",
     "image": "images/img-roseto-damare-classica-jazz-5-dicembre-2026.jpg",
     "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "femina-mostra-collettiva-2026",
+    "startDate": "2026-12-05",
+    "endDate": "2027-01-06",
+    "displayDate": "5 Dic 2026 – 6 Gen 2027",
+    "time": "17:00–19:30 (ven–dom; 23 Dic–1 Gen tutti i giorni)",
+    "title": "Femina – Mostra collettiva contemporanea",
+    "venue": "Villa Comunale, Roseto degli Abruzzi",
+    "city": "Roseto",
+    "description": "Mostra collettiva contemporanea con opere di Amalia Di Tecco, Cristina Mazzocchetti e Camilla Palazzese. Inaugurazione il 5 dicembre alle 18; ingresso gratuito.",
+    "tags": [
+      "Cultura",
+      "Arte"
+    ],
+    "sourceUrl": "https://piazzamartirinews.com/la-dimensione-femminile-nellarte-tre-autrici-rosetane-in-mostra-alla-villa-comunale/",
+    "price": "gratis",
+    "image": "images/femina-2026.jpg",
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "i-sogni-della-sciarbacane-2026",
+    "startDate": "2026-11-20",
+    "endDate": "2027-03-31",
+    "displayDate": "20 Nov 2026 – 31 Mar 2027",
+    "time": "Inaugurazione 19:00; orari di visita da verificare",
+    "title": "I sogni della sciarbacane – mostra di Lucia de Novellis",
+    "venue": "Libreria La Cura, Roseto degli Abruzzi",
+    "city": "Roseto",
+    "description": "Mostra di Lucia de Novellis, artista abruzzese, tra illustrazione, memoria familiare e tradizione abruzzese. Inaugurazione il 20 novembre alle 19.",
+    "tags": [
+      "Cultura",
+      "Arte"
+    ],
+    "sourceUrl": "https://www.latestata.it/agenda-cittadina/evento/i-sogni-della-sciarbacane-roseto-degli-abruzzi/",
+    "price": "gratis",
+    "image": "images/i-sogni-della-sciarbacane-2026.jpg",
+    "updatedAt": "2026-11-27"
   }
 ]
