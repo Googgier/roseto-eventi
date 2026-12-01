@@ -4124,5 +4124,390 @@
     "price": "gratis",
     "image": "images/i-sogni-della-sciarbacane-2026.jpg",
     "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "sbt-christmas-village-2026",
+    "startDate": "2026-11-28",
+    "endDate": "2027-01-10",
+    "displayDate": "28 Nov 2026 – 10 Gen 2027",
+    "time": "Orari variabili",
+    "title": "SBT Christmas Village 2026/2027",
+    "venue": "Piazza Giorgini e Viale Buozzi, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Villaggio natalizio con pista di ghiaccio, trenino, mercatini, casa di Babbo Natale e animazione per famiglie.",
+    "tags": [
+      "Mercatini",
+      "Famiglia",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "misto",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-natale-e-il-bosco-incantato-2026",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-20",
+    "displayDate": "5–20 Dic 2026",
+    "time": "16:30–20:00",
+    "title": "Natale e il Bosco Incantato",
+    "venue": "Parco Eleonora, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Evento immersivo con scenografie fiabesche, Casa di Babbo Natale e attività per famiglie.",
+    "tags": [
+      "Famiglia",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "a pagamento",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-natale-da-paz-2026",
+    "startDate": "2026-12-07",
+    "endDate": "2027-01-10",
+    "displayDate": "7 Dic 2026 – 10 Gen 2027",
+    "time": "10:00–13:00 / 16:00–19:00",
+    "title": "Natale da Paz!",
+    "venue": "Palazzina Azzurra, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Esposizione del celebre presepe disegnato da Andrea Pazienza.",
+    "tags": [
+      "Cultura",
+      "Arte"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-fiera-di-santa-lucia-2026",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "displayDate": "12–13 Dic 2026",
+    "time": "08:00–22:00",
+    "title": "Fiera di Santa Lucia",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Mercato natalizio allestito nelle vie del centro cittadino.",
+    "tags": [
+      "Mercatini",
+      "Tradizione"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-babbo-natale-arriva-dal-mare-2026",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "displayDate": "19 Dic 2026",
+    "time": "16:00",
+    "title": "Babbo Natale arriva dal mare",
+    "venue": "Area portuale, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Arrivo scenografico di Babbo Natale dal mare con animazione natalizia.",
+    "tags": [
+      "Famiglia",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-natale-al-borgo-2026",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "displayDate": "27 Dic 2026",
+    "time": "Da definire",
+    "title": "Natale al Borgo",
+    "venue": "Paese Alto, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Scenette in vernacolo, stand gastronomici, mercatini, giochi e animazione nel borgo storico.",
+    "tags": [
+      "Tradizione",
+      "Mercatini",
+      "Famiglia"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-concerto-di-fine-anno-2026",
+    "startDate": "2026-12-30",
+    "endDate": "2026-12-30",
+    "displayDate": "30 Dic 2026",
+    "time": "21:00",
+    "title": "Concerto di fine anno",
+    "venue": "Palariviera, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Concerto di fine anno con l’Orchestra Sinfonica G. Rossini diretta da Daniele Agiman e brindisi augurale.",
+    "tags": [
+      "Musica",
+      "Classica"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-max-gazze-concerto-capodanno-2026",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "displayDate": "31 Dic 2026",
+    "time": "Da definire",
+    "title": "Max Gazzè – Concerto di Capodanno",
+    "venue": "Piazza San Giovanni Battista, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Concerto gratuito di Max Gazzè per salutare il 2026 e accogliere il 2027.",
+    "tags": [
+      "Musica",
+      "Concerto"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-giorgio-vanni-live-2027",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-01",
+    "displayDate": "1 Gen 2027",
+    "time": "15:00–21:00",
+    "title": "Giorgio Vanni – esibizione live",
+    "venue": "Viale Buozzi, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Pomeriggio di spettacoli per bambini e famiglie con esibizione live di Giorgio Vanni.",
+    "tags": [
+      "Musica",
+      "Famiglia",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-onde-sonore-2027",
+    "startDate": "2027-01-01",
+    "endDate": "2027-01-02",
+    "displayDate": "1–2 Gen 2027",
+    "time": "Da definire",
+    "title": "Onde Sonore",
+    "venue": "Mercato Ittico, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Incontri sulla memoria della marineria, proposte gastronomiche, live band e DJ set.",
+    "tags": [
+      "Musica",
+      "Cultura",
+      "Enogastronomia"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "misto",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-villaggio-di-harry-potter-2027",
+    "startDate": "2027-01-03",
+    "endDate": "2027-01-03",
+    "displayDate": "3 Gen 2027",
+    "time": "15:00–19:00",
+    "title": "Villaggio di Harry Potter",
+    "venue": "Piazza Giorgini, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Pomeriggio a tema fantasy per famiglie, con animazione ispirata al mondo del mago più famoso.",
+    "tags": [
+      "Famiglia",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-ancoraincoro-joyful-gospel-night-2027",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-05",
+    "displayDate": "5 Gen 2027",
+    "time": "21:00",
+    "title": "ANCORAinCORO Joyful Gospel Night",
+    "venue": "Palariviera, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Concerto gospel di beneficenza con ANCORAinCORO.",
+    "tags": [
+      "Musica",
+      "Concerto"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "a pagamento",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-arrivo-della-befana-2027",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-06",
+    "displayDate": "6 Gen 2027",
+    "time": "Da definire",
+    "title": "L’arrivo della Befana",
+    "venue": "San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Appuntamento dell’Epifania con la Befana e attività dedicate a grandi e piccini.",
+    "tags": [
+      "Famiglia",
+      "Tradizione",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-christmas-music-fest-8-dicembre-2026",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "displayDate": "8 Dic 2026",
+    "time": "Da definire",
+    "title": "Christmas Music Fest",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Esibizione di live band e performance musicali nel centro cittadino.",
+    "tags": [
+      "Musica",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-festa-dello-sport-e-dellamicizia-2026",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "displayDate": "20 Dic 2026",
+    "time": "Da definire",
+    "title": "Festa dello Sport e dell’Amicizia",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Festa annuale dedicata allo sport e all’amicizia.",
+    "tags": [
+      "Musica",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-oversoul-street-band-christmas-2026",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "displayDate": "20 Dic 2026",
+    "time": "Da definire",
+    "title": "Oversoul Street Band Christmas Edition",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Live band itinerante con 15 elementi nel centro cittadino.",
+    "tags": [
+      "Musica",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-xmas-musical-laser-show-2026",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-26",
+    "displayDate": "26 Dic 2026",
+    "time": "Da definire",
+    "title": "Xmas Musical Laser Show",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Spettacolo laser musicale sincronizzato con cannoni sparaneve.",
+    "tags": [
+      "Musica",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-christmas-music-fest-24-dicembre-2026",
+    "startDate": "2026-12-24",
+    "endDate": "2026-12-24",
+    "displayDate": "24 Dic 2026",
+    "time": "Da definire",
+    "title": "Christmas Music Fest",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Esibizione di live band e performance musicali nel centro cittadino.",
+    "tags": [
+      "Musica",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-christmas-music-fest-30-dicembre-2026",
+    "startDate": "2026-12-30",
+    "endDate": "2026-12-30",
+    "displayDate": "30 Dic 2026",
+    "time": "Da definire",
+    "title": "Christmas Music Fest",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Esibizione di live band e performance musicali nel centro cittadino.",
+    "tags": [
+      "Musica",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "sbt-accensione-luminarie-2026",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "displayDate": "5 Dic 2026",
+    "time": "Da definire",
+    "title": "Accensione delle luminarie cittadine",
+    "venue": "Centro città, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Accensione delle luminarie cittadine per l’avvio delle festività natalizie.",
+    "tags": [
+      "Tradizione",
+      "Intrattenimento"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "",
+    "updatedAt": "2026-12-01"
   }
 ]
