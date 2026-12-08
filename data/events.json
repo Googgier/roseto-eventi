@@ -4973,5 +4973,45 @@
     "price": "gratis",
     "image": "",
     "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "mare-altro-mario-lupo-2026",
+    "startDate": "2026-10-24",
+    "endDate": "2027-01-31",
+    "displayDate": "24 Ott 2026 – 31 Gen 2027",
+    "time": "10:00–13:00 e 16:00–19:00",
+    "title": "MARE ALTRO – mostra antologica di Mario Lupo",
+    "venue": "Palazzina Azzurra, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Mostra antologica di Mario Lupo organizzata in occasione del centenario della nascita dell’artista.",
+    "tags": [
+      "Cultura",
+      "Arte",
+      "Mostre"
+    ],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/sbt-christmas-holidays-26/",
+    "price": "gratis",
+    "image": "images/mare-altro-2026.jpg",
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "la-magia-del-natale-silvi-2026",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "displayDate": "8 Dic 2026",
+    "time": "16:00",
+    "title": "La Magia del Natale – I classici di Natale incontrano la magia Disney",
+    "venue": "Piazza Marconi, Silvi Marina",
+    "city": "Silvi",
+    "description": "Concerto natalizio della Cartoons Orchestra con i classici di Natale e le musiche Disney.",
+    "tags": [
+      "Musica",
+      "Spettacolo",
+      "Natale"
+    ],
+    "sourceUrl": "https://www.visitsilvi.it/eventi-e-manifestazioni/la-magia-del-natale/29-137.html",
+    "price": "gratis",
+    "image": "images/la-magia-del-natale-silvi-2026.jpg",
+    "updatedAt": "2026-12-08"
   }
 ]
