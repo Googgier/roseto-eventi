@@ -5013,5 +5013,21 @@
     "price": "gratis",
     "image": "images/la-magia-del-natale-silvi-2026.jpg",
     "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "l-anima-a-rallegrar-san-benedetto-2026",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "displayDate": "11 Dic 2026",
+    "time": "21:00–23:30",
+    "title": "L’anima a rallegrar: il vino tra poesia, musica ed emozioni",
+    "venue": "Teatro Concordia, San Benedetto del Tronto",
+    "city": "San Benedetto",
+    "description": "Spettacolo teatrale e musicale conclusivo dell’ottava edizione della rassegna In Art, con Paolo Restuccia, Klassik Italian Swing e il soprano Ivanna Speranza. Ingresso libero con offerta consapevole.",
+    "tags": ["Cultura", "Musica", "Spettacolo"],
+    "sourceUrl": "https://turismo.comunesbt.it/evento/lanima-a-rallegrar/",
+    "price": "gratis",
+    "image": "images/l-anima-a-rallegrar-san-benedetto-2026.jpg",
+    "updatedAt": "2026-12-11"
   }
 ]
